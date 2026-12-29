@@ -1,0 +1,4 @@
+- insert:
+    - id: dshclean
+      name: dshclean
+      config: {}
